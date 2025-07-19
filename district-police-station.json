@@ -1,0 +1,465 @@
+{
+  "divisions": [
+    {
+      "name": "Dhaka",
+      "districts": [
+        {
+          "name": "Dhaka",
+          "police_stations": [
+            "Adabor", "Badda", "Banani", "Bangshal", "Dhanmondi", "Gulshan", "Hazaribag", "Jatrabari", 
+            "Kafrul", "Keraniganj", "Khilgaon", "Lalbagh", "Mirpur", "Mohammadpur", "Motijheel", 
+            "Pallabi", "Ramna", "Savar", "Shahbagh", "Tejgaon", "Uttara", "Wari", "Chalkbazar", 
+            "Dakshinkhan", "Darus-Salam", "Demra", "Gandaria", "Kalabagan", "Kamrangirchar", 
+            "Khilkhet", "Kadamtoli", "Kotwali", "New Market", "Paltan", "Shah Ali", "Turag", "Uttarkhan"
+          ]
+        },
+        {
+          "name": "Gazipur",
+          "police_stations": [
+            "Joydebpur", "Tongi", "Sreepur", "Kaliakoir", "Kapasia", "Kaligonj"
+          ]
+        },
+        {
+          "name": "Narsingdi",
+          "police_stations": [
+            "Narshingdi Sadar", "Raypura", "Shibpur", "Belabo", "Monohordi", "Polash"
+          ]
+        },
+        {
+          "name": "Munshiganj",
+          "police_stations": [
+            "Munshigonj Sadar", "Tongibari", "Louhojong", "Gozaria", "Sreenagar", "Sirajdikhan"
+          ]
+        },
+        {
+          "name": "Narayanganj",
+          "police_stations": [
+            "Narayanganj Sadar", "Fatulla", "Port", "Siddiganj", "Araihazar", "Sonargaon", "Rupganj"
+          ]
+        },
+        {
+          "name": "Tangail",
+          "police_stations": [
+            "Tangail Sadar", "Delduar", "Nagarpur", "Mirzapur", "Gopalpur", "Madhupur", "Ghatail", 
+            "Kalihati", "Sakhipur", "Basail", "Bhuapur", "Dhanbari"
+          ]
+        },
+        {
+          "name": "Kishoreganj",
+          "police_stations": [
+            "Kishoregonj Model", "Karimganj", "Tarail", "Hossainpur", "Pakundia", "Katiadi Model", 
+            "Bajitpur", "Kuliarchar", "Bhairab", "Austagram", "Mithamoin", "Itna", "Nikli"
+          ]
+        },
+        {
+          "name": "Manikganj",
+          "police_stations": [
+            "Manikganj Sadar", "Singair", "Shibalaya", "Harirampur", "Ghior", "Daulatpur", "Saturia"
+          ]
+        },
+        {
+          "name": "Faridpur",
+          "police_stations": [
+            "Kotwali", "Modhukhali", "Boalmari", "Alfadanga", "Char Vodrason", "Nagarkanda", 
+            "Sadarpur", "Saltha", "Bhanga"
+          ]
+        },
+        {
+          "name": "Madaripur",
+          "police_stations": [
+            "Madaripur Sadar", "Rajoir", "Kalkini", "Chashar", "Shibchar"
+          ]
+        },
+        {
+          "name": "Shariatpur",
+          "police_stations": [
+            "Palong", "Naria", "Janjira", "Vedorgong", "Damudya", "Gosairhat", "Shakhipur"
+          ]
+        },
+        {
+          "name": "Rajbari",
+          "police_stations": [
+            "Rajbari Sadar", "Baliakandi", "Pangsha", "Kalukhali", "Goalandaghat"
+          ]
+        },
+        {
+          "name": "Gopalganj",
+          "police_stations": [
+            "Gopalgonj", "Mokshudpur", "Kashiani", "Kotalipara", "Tongipara"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chittagong",
+      "districts": [
+        {
+          "name": "Chittagong",
+          "police_stations": [
+            "Kotwali", "Chandgaon", "Panchlaish", "Doublemooring", "Pahartali", "Bandar", 
+            "Baijid Bostami", "Hali Shohor", "Kornafuli", "Potenga", "Bakolia", "Akborsha", 
+            "Shodhorgat", "EPZ", "Chokbazar", "Kulshi"
+          ]
+        },
+        {
+          "name": "Cox's Bazar",
+          "police_stations": [
+            "Cox's Bazar Sadar", "Chakaria", "Pekua", "Kutubdia", "Ukhia", "Teknaf", "Ramu", "Moheshkhali"
+          ]
+        },
+        {
+          "name": "Rangamati",
+          "police_stations": [
+            "Kotowali", "Kaptai", "Kowkhali", "Rajasthali", "Bilaichhari", "Langadu", "Naniarchar", 
+            "Juraichhari", "Barkal", "Baghaichhari", "Chandroghona", "Sazek"
+          ]
+        },
+        {
+          "name": "Bandarban",
+          "police_stations": [
+            "Bandarban Sadar", "Royansori", "Ruma", "Thanchi", "Lama", "Alikadom", "Nayikhonsori"
+          ]
+        },
+        {
+          "name": "Khagrachari",
+          "police_stations": [
+            "Khagrachari Sadar", "Dighinala", "Panchhari", "Matiranga", "Mahalchhari", "Laxmichhari", 
+            "Ramgarh", "Manikchhari", "Guimara"
+          ]
+        },
+        {
+          "name": "Feni",
+          "police_stations": [
+            "Feni Model", "Dhagonbhuiyan", "Sonagazi", "Sagolnaiyan", "Fulgazi", "Porshuram"
+          ]
+        },
+        {
+          "name": "Lakshmipur",
+          "police_stations": [
+            "Laxmipur Sadar", "Raipur", "Ramgonj", "Ramgoti", "Kamalnagar"
+          ]
+        },
+        {
+          "name": "Comilla",
+          "police_stations": [
+            "Kotwali Model", "Sadar Dakkhin", "Daudkandi", "Chandina", "Muradnagar", "Choddogram", 
+            "Debiddar", "Burichang", "Laksham", "Nangolkot", "Borura", "Homna", "Titas", "Meghna"
+          ]
+        },
+        {
+          "name": "Noakhali",
+          "police_stations": [
+            "Shudharam", "Companyganj", "Hatia", "Charjabbar", "Kabirhut", "Begumganj", "Chatkhil", 
+            "Sunaimuri", "Senbag"
+          ]
+        },
+        {
+          "name": "Brahmanbaria",
+          "police_stations": [
+            "Brahmanbaria Sadar", "Kasba", "Nabinagar", "Sarail", "Ashuganj", "Akhaura", 
+            "Bancharampur", "Bijoynagar", "Nasirnagar"
+          ]
+        },
+        {
+          "name": "Chandpur",
+          "police_stations": [
+            "Chandpur Sadar", "Haimchar", "Kachua", "Shahrasti", "Matlab North", "Matlab South", 
+            "Faridganj", "Hajiganj"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rajshahi",
+      "districts": [
+        {
+          "name": "Rajshahi",
+          "police_stations": [
+            "Boalia", "Rajpara", "Motihar", "Shah Makhdum", "Paba", "Bagmara", "Durgapur", 
+            "Godagari", "Tanore", "Bagha", "Charghat", "Puthia", "Mohanpur"
+          ]
+        },
+        {
+          "name": "Chapainawabganj",
+          "police_stations": [
+            "Chapainawabganj Sadar", "Shibganj", "Gomastapur", "Nachole", "Bholahat"
+          ]
+        },
+        {
+          "name": "Natore",
+          "police_stations": [
+            "Natore Sadar", "Singra", "Baraigram", "Lalpur", "Gurudaspur", "Bagatipara", "Naldanga"
+          ]
+        },
+        {
+          "name": "Naogaon",
+          "police_stations": [
+            "Naogaon Sadar", "Atrai", "Badalgachhi", "Dhamoirhat", "Manda", "Mohadevpur", "Niamatpur", 
+            "Patnitala", "Porsha", "Raninagar", "Sapahar"
+          ]
+        },
+        {
+          "name": "Bogra",
+          "police_stations": [
+            "Bogra Sadar", "Adamdighi", "Dhunat", "Dupchanchia", "Gabtali", "Kahaloo", "Nandigram", 
+            "Sariakandi", "Shajahanpur", "Sherpur", "Shibganj", "Sonatala"
+          ]
+        },
+        {
+          "name": "Joypurhat",
+          "police_stations": [
+            "Joypurhat Sadar", "Akkelpur", "Kalai", "Khetlal", "Panchbibi"
+          ]
+        },
+        {
+          "name": "Pabna",
+          "police_stations": [
+            "Pabna Sadar", "Atgharia", "Bera", "Bhangura", "Chatmohar", "Faridpur", "Ishwardi", 
+            "Santhia", "Sujanagar"
+          ]
+        },
+        {
+          "name": "Sirajganj",
+          "police_stations": [
+            "Sirajganj Sadar", "Belkuchi", "Chauhali", "Kamarkhanda", "Kazipur", "Raiganj", 
+            "Shahjadpur", "Tarash", "Ullahpara"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Khulna",
+      "districts": [
+        {
+          "name": "Khulna",
+          "police_stations": [
+            "Khulna Sadar", "Khan Jahan Ali", "Daulatpur", "Khalishpur", "Sonadanga", "Aranghata", 
+            "Batiaghata", "Dacope", "Dumuria", "Dighalia", "Koyra", "Paikgachha", "Phultala", "Rupsha", 
+            "Terokhada"
+          ]
+        },
+        {
+          "name": "Jessore",
+          "police_stations": [
+            "Jessore Sadar", "Abhaynagar", "Bagherpara", "Chaugachha", "Jhikargachha", "Keshabpur", 
+            "Manirampur", "Sharsha"
+          ]
+        },
+        {
+          "name": "Satkhira",
+          "police_stations": [
+            "Satkhira Sadar", "Assasuni", "Debhata", "Kalaroa", "Kaliganj", "Shyamnagar", "Tala"
+          ]
+        },
+        {
+          "name": "Meherpur",
+          "police_stations": [
+            "Meherpur Sadar", "Gangni", "Mujibnagar"
+          ]
+        },
+        {
+          "name": "Narail",
+          "police_stations": [
+            "Narail Sadar", "Kalia", "Lohagara"
+          ]
+        },
+        {
+          "name": "Chuadanga",
+          "police_stations": [
+            "Chuadanga Sadar", "Alamdanga", "Damurhuda", "Jibannagar"
+          ]
+        },
+        {
+          "name": "Kushtia",
+          "police_stations": [
+            "Kushtia Sadar", "Bheramara", "Daulatpur", "Khoksa", "Kumarkhali", "Mirpur"
+          ]
+        },
+        {
+          "name": "Magura",
+          "police_stations": [
+            "Magura Sadar", "Mohammadpur", "Shalikha", "Sreepur"
+          ]
+        },
+        {
+          "name": "Bagerhat",
+          "police_stations": [
+            "Bagerhat Sadar", "Chitalmarch", "Fakirhat", "Kachua", "Mollahat", "Mongla", "Morrelganj", 
+            "Rampal", "Sarankhola"
+          ]
+        },
+        {
+          "name": "Jhenaidah",
+          "police_stations": [
+            "Jhenaidah Sadar", "Harinakunda", "Kaliganj", "Kotchandpur", "Maheshpur", "Shailkupa"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Barisal",
+      "districts": [
+        {
+          "name": "Barisal",
+          "police_stations": [
+            "Barisal Sadar", "Airport", "Kaunia", "Kashipur", "Kotwali", "Agailjhara", "Babuganj", 
+            "Bakerganj", "Banaripara", "Gournadi", "Hizla", "Mehendiganj", "Muladi", "Wazirpur"
+          ]
+        },
+        {
+          "name": "Jhalokati",
+          "police_stations": [
+            "Jhalokati Sadar", "Kathalia", "Nalchity", "Rajapur"
+          ]
+        },
+        {
+          "name": "Patuakhali",
+          "police_stations": [
+            "Patuakhali Sadar", "Bauphal", "Dashmina", "Dumki", "Galachipa", "Kalapara", "Mirzaganj", 
+            "Rangabali"
+          ]
+        },
+        {
+          "name": "Pirojpur",
+          "police_stations": [
+            "Pirojpur Sadar", "Bhandaria", "Kawkhali", "Mathbaria", "Nazirpur", "Nesarabad", "Zianagar"
+          ]
+        },
+        {
+          "name": "Bhola",
+          "police_stations": [
+            "Bhola Sadar", "Borhanuddin", "Char Fasson", "Daulatkhan", "Lalmohan", "Manpura", "Tazumuddin"
+          ]
+        },
+        {
+          "name": "Barguna",
+          "police_stations": [
+            "Barguna Sadar", "Amtali", "Bamna", "Betagi", "Patharghata", "Taltali"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sylhet",
+      "districts": [
+        {
+          "name": "Sylhet",
+          "police_stations": [
+            "Sylhet Sadar", "Airport", "Kotwali", "Jalalabad", "Shahporan", "Balaganj", "Beanibazar", 
+            "Bishwanath", "Companiganj", "Fenchuganj", "Golapganj", "Gowainghat", "Jaintiapur", 
+            "Kanaighat", "Zakiganj"
+          ]
+        },
+        {
+          "name": "Moulvibazar",
+          "police_stations": [
+            "Moulvibazar Sadar", "Barlekha", "Juri", "Kamalganj", "Kulaura", "Rajnagar", "Sreemangal"
+          ]
+        },
+        {
+          "name": "Habiganj",
+          "police_stations": [
+            "Habiganj Sadar", "Ajmiriganj", "Bahubal", "Baniyachong", "Chunarughat", "Lakhai", 
+            "Madhabpur", "Nabiganj"
+          ]
+        },
+        {
+          "name": "Sunamganj",
+          "police_stations": [
+            "Sunamganj Sadar", "Bishwambarpur", "Chhatak", "Dakshin Sunamganj", "Derai", "Dharmapasha", 
+            "Dowarabazar", "Jagannathpur", "Jamalganj", "Sullah", "Tahirpur"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rangpur",
+      "districts": [
+        {
+          "name": "Rangpur",
+          "police_stations": [
+            "Rangpur Sadar", "Badarganj", "Gangachhara", "Kaunia", "Mithapukur", "Pirgachha", 
+            "Pirganj", "Taraganj"
+          ]
+        },
+        {
+          "name": "Dinajpur",
+          "police_stations": [
+            "Dinajpur Sadar", "Birampur", "Birganj", "Biral", "Bochaganj", "Chirirbandar", "Fulbari", 
+            "Ghoraghat", "Hakimpur", "Kaharole", "Khansama", "Nawabganj", "Parbatipur"
+          ]
+        },
+        {
+          "name": "Kurigram",
+          "police_stations": [
+            "Kurigram Sadar", "Bhurungamari", "Chilmari", "Nageshwari", "Phulbari", "Rajarhat", 
+            "Rajibpur", "Rowmari", "Ulipur"
+          ]
+        },
+        {
+          "name": "Gaibandha",
+          "police_stations": [
+            "Gaibandha Sadar", "Fulchhari", "Gobindaganj", "Palashbari", "Sadullapur", "Saghata", 
+            "Sundarganj"
+          ]
+        },
+        {
+          "name": "Nilphamari",
+          "police_stations": [
+            "Nilphamari Sadar", "Dimla", "Domar", "Jaldhaka", "Kishoreganj", "Saidpur"
+          ]
+        },
+        {
+          "name": "Panchagarh",
+          "police_stations": [
+            "Panchagarh Sadar", "Atwari", "Boda", "Debiganj", "Tetulia"
+          ]
+        },
+        {
+          "name": "Thakurgaon",
+          "police_stations": [
+            "Thakurgaon Sadar", "Baliadangi", "Haripur", "Pirganj", "Ranisankail"
+          ]
+        },
+        {
+          "name": "Lalmonirhat",
+          "police_stations": [
+            "Lalmonirhat Sadar", "Aditmari", "Hatibandha", "Kaliganj", "Patgram"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mymensingh",
+      "districts": [
+        {
+          "name": "Mymensingh",
+          "police_stations": [
+            "Mymensingh Sadar", "Bhaluka", "Dhobaura", "Fulbaria", "Gaffargaon", "Gauripur", 
+            "Haluaghat", "Ishwarganj", "Muktagachha", "Nandail", "Phulpur", "Trishal"
+          ]
+        },
+        {
+          "name": "Jamalpur",
+          "police_stations": [
+            "Jamalpur Sadar", "Baksiganj", "Dewanganj", "Islampur", "Madarganj", "Melandaha", 
+            "Sarishabari"
+          ]
+        },
+        {
+          "name": "Netrokona",
+          "police_stations": [
+            "Netrokona Sadar", "Atpara", "Barhatta", "Durgapur", "Khaliajuri", "Kalmakanda", 
+            "Kendua", "Madan", "Mohanganj", "Purbadhala"
+          ]
+        },
+        {
+          "name": "Sherpur",
+          "police_stations": [
+            "Sherpur Sadar", "Jhenaigati", "Nakla", "Nalitabari", "Sreebardi"
+          ]
+        }
+      ]
+    }
+  ]
+}
